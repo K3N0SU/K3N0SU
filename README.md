@@ -20,7 +20,7 @@
 | | |
 |---|---|
 | **[Kingolo](https://github.com/K3N0SU/kingolo)** | An operating system written from scratch in C. It boots from UEFI onto bare metal with its own kernel, drivers, network stack, compositor and apps, and has a Linux edition that runs Chromium, Steam, Minecraft and Windows programs. Multi-monitor, Liquid Glass UI. |
-| **[Kingolo IDE](https://github.com/K3N0SU/clickscript)** | A desktop IDE that runs a team of coding agents across several repos at once, in isolated git worktrees, with a task dependency graph and diffs you review hunk by hunk. |
+| **[Kingolo IDE](https://github.com/K3N0SU/kingolo-ide)** | A desktop IDE with agentic coding and inline change review, parallel agents across repos in their own git worktrees, a Node debugger, test coverage in the gutter and a JavaScript and Java deobfuscation workbench. |
 | **[tinylm](https://github.com/K3N0SU/tinylm)** | A small language model built from zero in PyTorch: BPE tokenizer, transformer, a Triton attention kernel, speculative decoding and int8 quantization. |
 | **[qwen-forge](https://github.com/K3N0SU/qwen-forge)** | QLoRA fine-tuning of Qwen3-4B to decode network packets from hex dumps and write Java, checked against tshark on captured traffic. |
 | **[IGNIS-SI](https://github.com/K3N0SU/IGNIS-SI)** | NASA Space Apps entry: shows the cool flames a camera cannot see in microgravity and predicts what restarting the cabin fans would do, built on 261 FLEX droplet burns flown on the ISS. |
